@@ -644,7 +644,7 @@ def render_summary(items, totals, header_info):
             "備考": item["note"]
         } for item in items])
 
-        st.dataframe(df, width=None)
+        st.dataframe(df, use_container_width=True)
 
         # 合計表示
         st.markdown("### 💰 合計")
